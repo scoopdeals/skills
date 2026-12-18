@@ -1,0 +1,28 @@
+{
+  "name": "scoopdeals",
+  "version": "1.0.0",
+  "description": "Current US deals and price drops with price history from Scoopdeals: four skills (find deals, check a deal's price history, biggest real price drops, is the upgrade worth it) and the read-only Scoopdeals MCP server. Free, no key.",
+  "author": {
+    "name": "Scoopdeals",
+    "url": "https://scoopdeals.com"
+  },
+  "homepage": "https://scoopdeals.com/developers",
+  "repository": "https://github.com/scoopdeals/skills",
+  "license": "MIT",
+  "keywords": [
+    "deals",
+    "price history",
+    "shopping",
+    "price drops",
+    "amazon",
+    "mcp"
+  ],
+  "mcpServers": {
+    "scoopdeals": {
+      "type": "http",
+      "url": "https://scoopdeals.com/mcp"
+    }
+  },
+  "icon": ".claude-plugin/icon.jpg",
+  "privacyPolicyUrl": "https://scoopdeals.com/privacy-policy"
+}

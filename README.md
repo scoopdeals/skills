@@ -19,6 +19,21 @@ npx skills add scoopdeals/skills --skill find-us-deals
 
 Works with Claude Code, Codex, Cursor, OpenCode and other agents that support skills.
 
+### As a Claude Code plugin
+
+The plugin adds the four skills and the read-only Scoopdeals MCP server:
+
+```
+/plugin install scoopdeals --marketplace scoopdeals/skills
+```
+
+Or in two steps: `/plugin marketplace add scoopdeals/skills`, then `/plugin install scoopdeals@scoopdeals`.
+
+## Rules for agents
+
+[AGENTS.md](AGENTS.md) has the rules every agent should follow with Scoopdeals data: facts only, say when a price was
+checked, list-price discounts are the store's claim, US prices.
+
 ## Also available
 
 - MCP server: `https://scoopdeals.com/mcp` (Streamable HTTP, no sign-in). [Guide](https://scoopdeals.com/developers/mcp)
@@ -30,4 +45,4 @@ Works with Claude Code, Codex, Cursor, OpenCode and other agents that support sk
 US stores, prices in US dollars; prices change quickly, and each deal says when we checked it. When someone buys
 through Scoopdeals links, Scoopdeals may earn a small fee; it costs them nothing extra.
 
-MIT License.
+[Privacy Policy](https://scoopdeals.com/privacy-policy) · MIT License.

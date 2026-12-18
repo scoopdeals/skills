@@ -1,0 +1,20 @@
+{
+  "name": "scoopdeals",
+  "owner": { "name": "Scoopdeals", "url": "https://scoopdeals.com" },
+  "metadata": { "description": "Official Scoopdeals plugins: US deals with price history for AI agents." },
+  "plugins": [
+    {
+      "name": "scoopdeals",
+      "source": "./",
+      "description": "Current US deals and price drops with price history: four skills and the read-only Scoopdeals MCP server.",
+      "homepage": "https://scoopdeals.com/developers",
+      "license": "MIT",
+      "skills": [
+        "./skills/find-us-deals",
+        "./skills/check-deal-price-history",
+        "./skills/biggest-real-price-drops",
+        "./skills/is-the-upgrade-worth-it"
+      ]
+    }
+  ]
+}
