@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "scoopdeals",
+  "displayName": "Scoopdeals",
+  "version": "1.0.0",
+  "description": "Current US deals and price drops with price history from Scoopdeals: four skills (find deals, check a deal's price history, biggest real price drops, is the upgrade worth it) and the read-only Scoopdeals MCP server. Free, no key.",
+  "author": { "name": "Scoopdeals", "url": "https://scoopdeals.com" },
+  "homepage": "https://scoopdeals.com/developers",
+  "repository": "https://github.com/scoopdeals/skills",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://scoopdeals.com/privacy-policy",
+  "termsOfServiceUrl": "https://scoopdeals.com/terms",
+  "keywords": ["deals", "price history", "shopping", "price drops", "amazon", "mcp"]
+}
