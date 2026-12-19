@@ -9,6 +9,7 @@ so AI agents can tell a real deal from a list-price markdown. They use the free 
 | [check-deal-price-history](skills/check-deal-price-history/SKILL.md) | Is this a good price? Today's price against its usual price and its lowest in 90 days |
 | [biggest-real-price-drops](skills/biggest-real-price-drops/SKILL.md) | Today's biggest real price drops: furthest below the usual price, not just big list-price discounts |
 | [is-the-upgrade-worth-it](skills/is-the-upgrade-worth-it/SKILL.md) | Is the bigger version worth the extra? The price gap today against the usual gap over 90 days |
+| [best-time-to-buy](skills/best-time-to-buy/SKILL.md) | When were Amazon prices lowest for a category in the last 3 months, and how far are today's prices from that low? |
 
 ## Install
 
@@ -21,7 +22,7 @@ Works with Claude Code, Codex, Cursor, OpenCode and other agents that support sk
 
 ### As a Claude Code plugin
 
-The plugin adds the four skills and the read-only Scoopdeals MCP server:
+The plugin adds the five skills and the read-only Scoopdeals MCP server:
 
 ```
 /plugin install scoopdeals --marketplace scoopdeals/skills
